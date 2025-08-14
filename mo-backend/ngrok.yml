@@ -1,0 +1,11 @@
+version: "2"
+authtoken: 2wgpHg7Gx5Q5txhD9q2Hvn4vYgL_4S8LXrjBbpR28ZGjiDGcj
+tunnels:
+  mo-backend:
+    addr: 3000
+    proto: http
+    inspect: false
+  mo-frontend:
+    addr: 3002
+    proto: http
+    inspect: false
